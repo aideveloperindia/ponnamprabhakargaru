@@ -1,0 +1,274 @@
+================================================================================
+TELANGANA TRANSPORT — MINISTER AI RESPONSE DEMO
+Project Information & Specifications
+================================================================================
+
+PROJECT OVERVIEW
+----------------
+A simple, secure demo website (Next.js + Tailwind) that demonstrates an AI-powered
+Q&A system for Telangana Transport & Road Safety. The system allows users to ask
+questions and receive official-style answers in Telugu (both text and audio) that
+appear to be from a Minister/CM, with clear labeling that content is AI-generated
+with explicit consent.
+
+GOAL
+----
+Scaffold a demo website showing:
+- Top nav with government logo centered and Minister/CM photos on either side
+- Dropdown of 100 predefined Telangana Transport & Road Safety questions
+- Input for custom questions
+- AI-generated answers (text + Telugu audio) with visible consent labels
+- Secure input sanitization and caching
+
+TECH STACK & LIBRARIES
+----------------------
+- Next.js (Pages Router for simplicity)
+- React + TailwindCSS
+- Node.js backend (Next.js API routes)
+- axios / node-fetch
+- dotenv for local environment variables
+- ElevenLabs API for Text-to-Speech (TTS)
+- OpenAI API for text generation (gpt-4o or gpt-4)
+- Basic local JSON for 100 predefined questions + canned answers
+- Simple in-memory cache (Map) in server for demo
+- Note: ffmpeg not required; ElevenLabs returns audio stream directly
+
+PROJECT FLOW
+------------
+
+1. USER INTERFACE (pages/index.js)
+   - Header: Government logo (center), Minister/CM photos (left/right)
+   - Main area:
+     * Dropdown with 100 predefined Transport & Road Safety questions
+     * Text area for custom questions
+     * "Ask" button
+     * Answer display area with disclaimer label
+     * Audio player for synthesized Telugu speech
+
+2. QUESTION HANDLING FLOW
+
+   PATH A: Predefined Question
+   ----------------------------
+   User selects question from dropdown
+     ↓
+   Frontend calls /api/ask with type='predefined' + question_id
+     ↓
+   API reads answer from data/questions.json (Telugu text)
+     ↓
+   API calls ElevenLabs TTS with Minister's voice_id
+     ↓
+   Returns: { text: "Telugu answer", audioUrl: "base64 audio" }
+     ↓
+   Frontend displays text + plays audio
+
+   PATH B: Custom Question
+   -----------------------
+   User types custom question
+     ↓
+   Frontend calls /api/ask with type='custom' + question_text
+     ↓
+   API validates & sanitizes input (removes profanity/policy violations)
+     ↓
+   API checks in-memory cache (key = sha256(question))
+     ↓
+   If cached: return cached result
+   If not cached:
+     ├─ Call OpenAI GPT-4 with system prompt:
+     │  "Respond in Telugu, concise (100-140 words), 
+     │   no policy commitments, end with 'నమస్తే.'"
+     ├─ Receive Telugu answer
+     ├─ Call ElevenLabs TTS API with voice_id
+     └─ Cache result & return { text, audioUrl }
+     ↓
+   Frontend displays answer with spinner → audio player
+
+3. SECURITY & COMPLIANCE
+   - Input sanitization (profanity/policy violation checks)
+   - Visible disclaimer: "AI-generated with Minister's explicit consent"
+   - In-memory cache to avoid duplicate API calls
+   - Error handling with fallback messages
+
+FILES TO GENERATE
+-----------------
+- package.json (with scripts: dev, build, start)
+- tailwind.config.js + postcss.config.js
+- pages/_app.js
+- pages/index.js
+- pages/api/ask.js
+- public/assets/gov_logo.png (placeholder)
+- public/assets/minister.jpg (placeholder)
+- public/assets/cm_left.jpg (placeholder)
+- public/assets/cm_right.jpg (placeholder)
+- data/questions.json (100 predefined Qs — transport & road safety)
+- styles/globals.css
+- README.md with run instructions and env var names
+
+ENVIRONMENT VARIABLES (REQUIRED)
+---------------------------------
+- OPENAI_API_KEY=...
+- ELEVENLABS_API_KEY=...
+- ELEVEN_VOICE_ID=...   # the created Minister voice ID in ElevenLabs
+- BASE_URL=http://localhost:3000  # for demo links if needed
+
+SECURITY & POLICY REQUIREMENTS
+-------------------------------
+- Keep a signed consent doc and consent recording in project secure storage
+  (do not upload to public repo)
+- Label every AI-generated audio/text visible on UI: 
+  "AI-generated with Minister's explicit consent"
+- Sanitize user input to remove profanity, scripts, or policy-violating asks
+- If question is disallowed, return polite fallback message and don't synthesize audio
+
+IMPLEMENTATION DETAILS
+-----------------------
+
+1. pages/index.js:
+   - Top nav: centered gov logo; left: CM photo; right: Minister photo
+     (or two CMs on either side of logo, whichever looks balanced)
+   - Use responsive design: small screens stack
+   - Main UI: question dropdown (100 predefined), text area for custom question,
+     "Ask" button, "Play Answer" audio element, answer text block with label,
+     Download badge button (generates simple PNG with JS or provides static badge link)
+   - If user selects predefined question: show canned Telugu answer from
+     data/questions.json and synthesize audio using ElevenLabs
+     (call /api/ask with type='predefined' and id)
+   - If user types new question: call /api/ask with type='custom' and user question text;
+     show spinner while waiting
+
+2. pages/api/ask.js:
+   - Validate input (type, question id or text)
+   - If type==='predefined': read from data/questions.json and return Telugu text,
+     generate audio via ElevenLabs
+   - If type==='custom': call OpenAI (ChatCompletions) with strict system prompt:
+     "You are a government communications assistant. Respond in Telugu. 
+      Keep answers concise (100-140 words). Do not make policy commitments. 
+      End the reply with 'నమస్తే.' (Namasthe in Telugu)."
+   - After receiving Telugu answer, call ElevenLabs TTS API to synthesize audio
+     with saved ELEVEN_VOICE_ID
+   - Return JSON: { text: "...", audioUrl: "data:audio/mpeg;base64,..." }
+     OR save audio to /public/tmp and return path
+     (For demo simplicity, return base64 audio in response; note in README this is
+     fine for small demos but use cloud storage for production)
+   - Implement in-memory cache to avoid repeated generation for identical questions
+     (key = sha256(question text + type))
+
+3. data/questions.json:
+   - Provide 100 curated Telangana Transport & Road Safety questions
+     (translated to English keys but answers in Telugu)
+   - Example categories:
+     * Bus fleet counts
+     * RTC modernization
+     * Road maintenance
+     * School bus safety
+     * Helmet laws
+     * Seatbelt regulations
+     * Traffic fines
+     * Parity for rural routes
+     * Bus timings
+     * Transport permits
+     * Pollution checks
+     * Electric bus roadmap
+     * Payment systems
+     * Emergency helplines
+     * Complaint processes
+     * Route expansions
+     * Passenger grievance redressal
+     * Last-mile connectivity
+     * Driver training
+     * License processes
+     * Vehicle fitness
+     * Vehicle registration
+     * Toll transparency
+     * Accessibility for differently-abled
+     * City-specific issues (Hyderabad, Warangal)
+     * District engagement
+     * Accident reporting
+   - For demo, add short Telugu answers to 10-20 of them and for rest supply
+     placeholder "Minister's office will provide details"
+     - Prefer to fill all 100 with concise drafts
+     - If that's long, at least create 100 question strings and provide canned
+       sample Telugu text for all
+
+4. UI DETAILS:
+   - Desktop: centered hero with question controls; right column with Minister photo
+     and "Consent: Minister approved AI voice" badge
+   - Use accessible buttons, labels, and keyboard support
+   - Audio player must have play/pause controls
+   - "Download Appreciation Badge" button below audio which downloads small PNG
+     with user's name + "Appreciation — Transport Dept."
+     (For demo: generate simple SVG data URL and let user download it)
+
+5. README.md:
+   - How to set env vars
+   - How to run (npm install, npm run dev)
+   - How to get ElevenLabs voice_id and where to place it
+   - Consent & compliance checklist
+   - Suggested production improvements:
+     * Cache to Redis
+     * Host audio on cloud storage
+     * Add RBAC for sensitive usage
+     * Logging & audit trail
+     * Rate limiting
+     * Profanity filters
+
+6. API CODE SAMPLES:
+   - Provide short sample of OpenAI and ElevenLabs calls in API code
+   - Include headers and error handling
+
+7. SITE-WIDE LABEL:
+   - Add visible label or small banner near answer:
+     "AI-generated content — Produced with Minister's explicit consent. 
+      For official matters, contact the Ministry at [phone/email]."
+
+DELIVERABLE
+-----------
+Scaffolded project that runs at http://localhost:3000 with stated behavior and
+placeholder images. Keep code clean and commented so Minister's team can inspect
+prompts & logs.
+
+TECHNICAL ARCHITECTURE
+----------------------
+Frontend (Next.js Pages Router)
+├── pages/index.js (Main UI)
+├── pages/_app.js (Global styles)
+└── styles/globals.css (Tailwind)
+
+Backend (Next.js API Routes)
+└── pages/api/ask.js
+    ├── Validates input
+    ├── Handles predefined vs custom
+    ├── Calls OpenAI (custom only)
+    ├── Calls ElevenLabs TTS (both paths)
+    └── Returns JSON with text + base64 audio
+
+Data
+└── data/questions.json (100 Q&A pairs)
+
+Assets
+└── public/assets/ (logos, photos)
+
+KEY FEATURES
+------------
+✓ 100 predefined questions with Telugu answers
+✓ Custom question support via OpenAI
+✓ Telugu audio synthesis using ElevenLabs (Minister voice clone)
+✓ Caching to reduce API calls
+✓ Responsive design (mobile-friendly)
+✓ Downloadable appreciation badge
+✓ Input sanitization and security
+✓ Clear AI-generated content labeling
+
+NOTES
+-----
+- Use Pages Router (not App Router) for simplicity
+- In-memory cache is fine for demo; note Redis for production
+- Base64 audio in response is fine for demo; note cloud storage for production
+- Placeholder images can be simple colored rectangles or basic images
+- Code should be clean and commented for inspection
+- All AI-generated content must have visible consent labels
+
+================================================================================
+End of Project Information
+================================================================================
+
+

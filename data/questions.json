@@ -1,0 +1,606 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question_en": "How many buses are there in the Telangana State Road Transport Corporation (TSRTC) fleet?",
+      "question_te": "తెలంగాణ రాష్ట్ర రోడ్ ట్రాన్స్పోర్ట్ కార్పొరేషన్ (TSRTC) ఫ్లీట్లో ఎన్ని బస్సులు ఉన్నాయి?",
+      "answer_te": "TSRTC ఫ్లీట్లో సుమారు 10,000 బస్సులు ఉన్నాయి. ఇవి రాష్ట్రంలోని అన్ని జిల్లాలకు సేవలను అందిస్తున్నాయి. నమస్తే."
+    },
+    {
+      "id": "2",
+      "question_en": "What is the government doing to modernize the bus fleet?",
+      "question_te": "బస్సు ఫ్లీట్ను ఆధునీకరించడానికి ప్రభుత్వం ఏమి చేస్తోంది?",
+      "answer_te": "ప్రభుత్వం ఎలక్ట్రిక్ బస్సులను పరిచయం చేస్తోంది మరియు పాత బస్సులను భర్తీ చేస్తోంది. ఈ కార్యక్రమం కాలుష్యాన్ని తగ్గించడానికి సహాయపడుతుంది. నమస్తే."
+    },
+    {
+      "id": "3",
+      "question_en": "What are the safety measures for school buses?",
+      "question_te": "పాఠశాల బస్సులకు భద్రతా చర్యలు ఏమిటి?",
+      "answer_te": "పాఠశాల బస్సులకు GPS ట్రాకింగ్, స్పీడ్ గవర్నర్, మొదటి సహాయ కిట్ మరియు ట్రైన్డ్ డ్రైవర్లు అవసరం. ప్రతి బస్సులో భద్రతా సూచనలు ఉండాలి. నమస్తే."
+    },
+    {
+      "id": "4",
+      "question_en": "Is wearing a helmet mandatory for two-wheeler riders?",
+      "question_te": "రెండు చక్రాల వాహనాలకు హెల్మెట్ ధరించడం తప్పనిసరి?",
+      "answer_te": "అవును, రెండు చక్రాల వాహనాలకు హెల్మెట్ ధరించడం తప్పనిసరి. ఇది మీ జీవితాన్ని రక్షిస్తుంది. హెల్మెట్ లేకుండా వెళ్లడం జరిమానాకు కారణమవుతుంది. నమస్తే."
+    },
+    {
+      "id": "5",
+      "question_en": "What is the fine for not wearing a seatbelt?",
+      "question_te": "సీట్ బెల్ట్ ధరించకపోవడానికి జరిమానా ఎంత?",
+      "answer_te": "సీట్ బెల్ట్ ధరించకపోవడానికి రూ. 1,000 జరిమానా విధించబడుతుంది. భద్రత కోసం ఎల్లప్పుడూ సీట్ బెల్ట్ ధరించండి. నమస్తే."
+    },
+    {
+      "id": "6",
+      "question_en": "How can I check bus timings online?",
+      "question_te": "బస్సు సమయాలను ఆన్లైన్లో ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "TSRTC వెబ్సైట్ లేదా మొబైల్ యాప్ ద్వారా బస్సు సమయాలను తనిఖీ చేయవచ్చు. ఇ-టికెట్ బుకింగ్ కూడా సాధ్యమే. నమస్తే."
+    },
+    {
+      "id": "7",
+      "question_en": "What is the process for getting a driving license?",
+      "question_te": "డ్రైవింగ్ లైసెన్స్ పొందే ప్రక్రియ ఏమిటి?",
+      "answer_te": "డ్రైవింగ్ లైసెన్స్ కోసం ఆన్లైన్లో దరఖాస్తు చేసి, టెస్ట్ ఇచ్చి, డాక్యుమెంట్లను సమర్పించాలి. వివరాలకు RTO కార్యాలయాన్ని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "8",
+      "question_en": "How often should vehicles undergo pollution checks?",
+      "question_te": "వాహనాలు ఎంత తరచుగా కాలుష్య తనిఖీకి లోనవుతాయి?",
+      "answer_te": "వాహనాలు ప్రతి 6 నెలలకు ఒకసారి కాలుష్య తనిఖీకి లోనవాలి. ఇది పర్యావరణ రక్షణకు అవసరం. నమస్తే."
+    },
+    {
+      "id": "9",
+      "question_en": "What is the emergency helpline number for road accidents?",
+      "question_te": "రోడ్ ప్రమాదాలకు అత్యవసర హెల్ప్‌లైన్ నంబర్ ఏమిటి?",
+      "answer_te": "రోడ్ ప్రమాదాలకు 108 అత్యవసర సేవను కాల్ చేయండి. వెంటనే సహాయం అందుతుంది. నమస్తే."
+    },
+    {
+      "id": "10",
+      "question_en": "How can I file a complaint about bus services?",
+      "question_te": "బస్సు సేవల గురించి ఫిర్యాదు ఎలా దాఖలు చేయగలను?",
+      "answer_te": "TSRTC వెబ్సైట్ లేదా కాల్ సెంటర్ ద్వారా ఫిర్యాదు దాఖలు చేయవచ్చు. మీ ఫిర్యాదు త్వరగా పరిష్కరించబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "11",
+      "question_en": "Are there electric buses in Telangana?",
+      "question_te": "తెలంగాణలో ఎలక్ట్రిక్ బస్సులు ఉన్నాయా?",
+      "answer_te": "అవును, తెలంగాణలో ఎలక్ట్రిక్ బస్సులు పరిచయం చేయబడ్డాయి. ఇవి పర్యావరణానికి స్నేహపూర్వకమైనవి. నమస్తే."
+    },
+    {
+      "id": "12",
+      "question_en": "What payment methods are accepted in buses?",
+      "question_te": "బస్సులలో ఏ చెల్లింపు పద్ధతులు అంగీకరించబడతాయి?",
+      "answer_te": "బస్సులలో నగదు, UPI, కార్డ్ మరియు మొబైల్ వాలెట్ చెల్లింపులు అంగీకరించబడతాయి. నమస్తే."
+    },
+    {
+      "id": "13",
+      "question_en": "How can I get a transport permit for commercial vehicles?",
+      "question_te": "వాణిజ్య వాహనాలకు రవాణా పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "వాణిజ్య వాహనాలకు RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. వివరాలకు RTOని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "14",
+      "question_en": "What are the road maintenance plans for rural areas?",
+      "question_te": "గ్రామీణ ప్రాంతాలకు రోడ్ నిర్వహణ ప్రణాళికలు ఏమిటి?",
+      "answer_te": "గ్రామీణ ప్రాంతాలలో రోడ్ల నిర్వహణ కోసం ప్రత్యేక ప్రణాళికలు ఉన్నాయి. నిరంతరం రోడ్లను మెరుగుపరుస్తున్నాము. నమస్తే."
+    },
+    {
+      "id": "15",
+      "question_en": "Is there a mobile app for TSRTC services?",
+      "question_te": "TSRTC సేవలకు మొబైల్ యాప్ ఉందా?",
+      "answer_te": "అవును, TSRTC మొబైల్ యాప్ అందుబాటులో ఉంది. ఇది బస్సు సమయాలు, టికెట్ బుకింగ్ మరియు ఇతర సేవలను అందిస్తుంది. నమస్తే."
+    },
+    {
+      "id": "16",
+      "question_en": "What safety features are mandatory in buses?",
+      "question_te": "బస్సులలో తప్పనిసరి భద్రతా లక్షణాలు ఏమిటి?",
+      "answer_te": "బస్సులలో ఫస్ట్ ఎయిడ్ కిట్, అగ్నిమాపక సాధనాలు, ఎమర్జెన్సీ ఎగ్జిట్ మరియు GPS ట్రాకింగ్ తప్పనిసరి. నమస్తే."
+    },
+    {
+      "id": "17",
+      "question_en": "How can differently-abled passengers access bus services?",
+      "question_te": "విభిన్నంగా సామర్థ్యం కలిగిన ప్రయాణికులు బస్సు సేవలను ఎలా యాక్సెస్ చేయగలరు?",
+      "answer_te": "విభిన్నంగా సామర్థ్యం కలిగిన ప్రయాణికుల కోసం ప్రత్యేక సౌకర్యాలు అందుబాటులో ఉన్నాయి. ర్యాంప్ మరియు ప్రత్యేక సీట్లు అందుబాటులో ఉన్నాయి. నమస్తే."
+    },
+    {
+      "id": "18",
+      "question_en": "What is the process for vehicle registration?",
+      "question_te": "వాహన నమోదు ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన నమోదు కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. ఆన్లైన్లో కూడా దరఖాస్తు చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "19",
+      "question_en": "Are there special bus services for senior citizens?",
+      "question_te": "ముసలివారి కోసం ప్రత్యేక బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ముసలివారికి రాయితీ టికెట్లు అందుబాటులో ఉన్నాయి. కొన్ని రూట్లలో ప్రత్యేక సేవలు కూడా ఉన్నాయి. నమస్తే."
+    },
+    {
+      "id": "20",
+      "question_en": "What is the fine for overspeeding?",
+      "question_te": "వేగవంతంగా వెళ్లడానికి జరిమానా ఎంత?",
+      "answer_te": "వేగవంతంగా వెళ్లడానికి రూ. 1,000 నుండి రూ. 2,000 వరకు జరిమానా విధించబడుతుంది. భద్రత కోసం వేగ పరిమితులను పాటించండి. నమస్తే."
+    },
+    {
+      "id": "21",
+      "question_en": "How can I track my bus in real-time?",
+      "question_te": "నా బస్సును రియల్-టైమ్లో ఎలా ట్రాక్ చేయగలను?",
+      "answer_te": "TSRTC మొబైల్ యాప్ లేదా వెబ్సైట్ ద్వారా బస్సును రియల్-టైమ్లో ట్రాక్ చేయవచ్చు. GPS ట్రాకింగ్ అందుబాటులో ఉంది. నమస్తే."
+    },
+    {
+      "id": "22",
+      "question_en": "What are the toll charges for highways?",
+      "question_te": "హైవేలకు టోల్ ఛార్జీలు ఎంత?",
+      "answer_te": "టోల్ ఛార్జీలు వాహన రకం మరియు దూరం ఆధారంగా మారుతూ ఉంటాయి. వివరాలకు టోల్ ప్లాజాను సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "23",
+      "question_en": "How can I report a pothole on the road?",
+      "question_te": "రోడ్లోని గుంటను ఎలా నివేదించగలను?",
+      "answer_te": "గుంటను నివేదించడానికి మొబైల్ యాప్ లేదా కాల్ సెంటర్ ద్వారా సంప్రదించండి. త్వరగా పరిష్కరించబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "24",
+      "question_en": "What is the last-mile connectivity plan?",
+      "question_te": "లాస్ట్-మైల్ కనెక్టివిటీ ప్రణాళిక ఏమిటి?",
+      "answer_te": "లాస్ట్-మైల్ కనెక్టివిటీ కోసం ఆటో-రిక్షాలు మరియు షేర్డ్ మొబిలిటీ సేవలు అందుబాటులో ఉన్నాయి. నమస్తే."
+    },
+    {
+      "id": "25",
+      "question_en": "How are bus drivers trained?",
+      "question_te": "బస్సు డ్రైవర్లు ఎలా శిక్షణ పొందుతారు?",
+      "answer_te": "బస్సు డ్రైవర్లు నియమిత శిక్షణ కార్యక్రమాల ద్వారా శిక్షణ పొందుతారు. భద్రత మరియు కస్టమర్ సేవలపై శిక్షణ ఇవ్వబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "26",
+      "question_en": "What is the vehicle fitness certificate validity?",
+      "question_te": "వాహన ఫిట్నెస్ సర్టిఫికేట్ చెల్లుబాటు ఎంత?",
+      "answer_te": "వాహన ఫిట్నెస్ సర్టిఫికేట్ సాధారణంగా 1 సంవత్సరం చెల్లుబాటు అవుతుంది. నమోదు చేసిన తర్వాత తప్పనిసరిగా పునర్విచారణ చేయాలి. నమస్తే."
+    },
+    {
+      "id": "27",
+      "question_en": "Are there night bus services available?",
+      "question_te": "రాత్రి బస్సు సేవలు అందుబాటులో ఉన్నాయా?",
+      "answer_te": "అవును, కొన్ని రూట్లలో రాత్రి బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTC వెబ్సైట్ను సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "28",
+      "question_en": "What is the process for accident reporting?",
+      "question_te": "ప్రమాద నివేదిక ప్రక్రియ ఏమిటి?",
+      "answer_te": "ప్రమాదం జరిగిన వెంటనే 108 కి కాల్ చేయండి. పోలీసులకు నివేదించండి మరియు ఇన్సూరెన్స్ క్లెయిమ్ కోసం డాక్యుమెంట్లను సేకరించండి. నమస్తే."
+    },
+    {
+      "id": "29",
+      "question_en": "How can I get a learner's license?",
+      "question_te": "లెర్నర్ లైసెన్స్ ఎలా పొందగలను?",
+      "answer_te": "లెర్నర్ లైసెన్స్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, టెస్ట్ ఇచ్చి, డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "30",
+      "question_en": "What are the bus routes connecting Hyderabad to other districts?",
+      "question_te": "హైదరాబాద్ను ఇతర జిల్లాలకు కనెక్ట్ చేసే బస్సు రూట్లు ఏమిటి?",
+      "answer_te": "హైదరాబాద్ నుండి అన్ని జిల్లాలకు నియమిత బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTC వెబ్సైట్ను సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "31",
+      "question_en": "How can I check vehicle registration status online?",
+      "question_te": "వాహన నమోదు స్థితిని ఆన్లైన్లో ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన నమోదు స్థితిని ఆన్లైన్లో RTO వెబ్సైట్ ద్వారా తనిఖీ చేయవచ్చు. వాహన నంబర్ లేదా చాసిస్ నంబర్ ఉపయోగించి తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "32",
+      "question_en": "What is the fine for driving without a license?",
+      "question_te": "లైసెన్స్ లేకుండా డ్రైవింగ్ చేయడానికి జరిమానా ఎంత?",
+      "answer_te": "లైసెన్స్ లేకుండా డ్రైవింగ్ చేయడానికి రూ. 5,000 జరిమానా విధించబడుతుంది. ఎల్లప్పుడూ లైసెన్స్ తోనే డ్రైవ్ చేయండి. నమస్తే."
+    },
+    {
+      "id": "33",
+      "question_en": "Are there AC buses available in rural routes?",
+      "question_te": "గ్రామీణ రూట్లలో AC బస్సులు అందుబాటులో ఉన్నాయా?",
+      "answer_te": "కొన్ని గ్రామీణ రూట్లలో AC బస్సులు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "34",
+      "question_en": "What is the process for vehicle transfer?",
+      "question_te": "వాహన బదిలీ ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన బదిలీ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. ఆన్లైన్లో కూడా దరఖాస్తు చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "35",
+      "question_en": "How can I get a duplicate driving license?",
+      "question_te": "డూప్లికేట్ డ్రైవింగ్ లైసెన్స్ ఎలా పొందగలను?",
+      "answer_te": "డూప్లికేట్ డ్రైవింగ్ లైసెన్స్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "36",
+      "question_en": "What are the bus ticket booking options?",
+      "question_te": "బస్సు టికెట్ బుకింగ్ ఎంపికలు ఏమిటి?",
+      "answer_te": "బస్సు టికెట్లను ఆన్లైన్, మొబైల్ యాప్, కౌంటర్ లేదా బస్సులోనే బుక్ చేసుకోవచ్చు. నమస్తే."
+    },
+    {
+      "id": "37",
+      "question_en": "How can I report traffic violations?",
+      "question_te": "ట్రాఫిక్ ఉల్లంఘనలను ఎలా నివేదించగలను?",
+      "answer_te": "ట్రాఫిక్ ఉల్లంఘనలను పోలీసులకు నివేదించవచ్చు లేదా మొబైల్ యాప్ ద్వారా నివేదించవచ్చు. నమస్తే."
+    },
+    {
+      "id": "38",
+      "question_en": "What is the fine for parking violations?",
+      "question_te": "పార్కింగ్ ఉల్లంఘనలకు జరిమానా ఎంత?",
+      "answer_te": "పార్కింగ్ ఉల్లంఘనలకు రూ. 500 నుండి రూ. 1,000 వరకు జరిమానా విధించబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "39",
+      "question_en": "Are there women-only bus services?",
+      "question_te": "మహిళలకు మాత్రమే బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "అవును, కొన్ని రూట్లలో మహిళలకు మాత్రమే బస్సు సేవలు అందుబాటులో ఉన్నాయి. ఇవి భద్రత కోసం అందించబడ్డాయి. నమస్తే."
+    },
+    {
+      "id": "40",
+      "question_en": "What is the vehicle insurance requirement?",
+      "question_te": "వాహన ఇన్సూరెన్స్ అవసరం ఏమిటి?",
+      "answer_te": "వాహనాలకు తప్పనిసరిగా ఇన్సూరెన్స్ ఉండాలి. ఇది మూడు రకాలు: తృతీయ పక్షం, సమగ్ర మరియు సంపూర్ణ. నమస్తే."
+    },
+    {
+      "id": "41",
+      "question_en": "How can I check bus availability?",
+      "question_te": "బస్సు లభ్యతను ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "బస్సు లభ్యతను TSRTC వెబ్సైట్ లేదా మొబైల్ యాప్ ద్వారా తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "42",
+      "question_en": "What are the road safety awareness programs?",
+      "question_te": "రోడ్ భద్రతా అవగాహన కార్యక్రమాలు ఏమిటి?",
+      "answer_te": "రోడ్ భద్రతా అవగాహన కార్యక్రమాలు పాఠశాలలు, కళాశాలలు మరియు ప్రజా స్థలాలలో నిర్వహించబడుతున్నాయి. నమస్తే."
+    },
+    {
+      "id": "43",
+      "question_en": "How can I get a vehicle fitness certificate?",
+      "question_te": "వాహన ఫిట్నెస్ సర్టిఫికేట్ ఎలా పొందగలను?",
+      "answer_te": "వాహన ఫిట్నెస్ సర్టిఫికేట్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, వాహన తనిఖీ చేయించాలి. నమస్తే."
+    },
+    {
+      "id": "44",
+      "question_en": "What is the fine for using mobile phone while driving?",
+      "question_te": "డ్రైవింగ్ చేస్తున్నప్పుడు మొబైల్ ఫోన్ ఉపయోగించడానికి జరిమానా ఎంత?",
+      "answer_te": "డ్రైవింగ్ చేస్తున్నప్పుడు మొబైల్ ఫోన్ ఉపయోగించడానికి రూ. 5,000 జరిమానా విధించబడుతుంది. భద్రత కోసం ఇది నిషేధించబడింది. నమస్తే."
+    },
+    {
+      "id": "45",
+      "question_en": "Are there express bus services?",
+      "question_te": "ఎక్స్ప్రెస్ బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "అవును, కొన్ని రూట్లలో ఎక్స్ప్రెస్ బస్సు సేవలు అందుబాటులో ఉన్నాయి. ఇవి తక్కువ స్టాప్లతో వేగంగా ప్రయాణం చేయడానికి అనుకూలం. నమస్తే."
+    },
+    {
+      "id": "46",
+      "question_en": "How can I renew my driving license?",
+      "question_te": "నా డ్రైవింగ్ లైసెన్స్ను ఎలా నవీకరించగలను?",
+      "answer_te": "డ్రైవింగ్ లైసెన్స్ నవీకరణ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. ఆన్లైన్లో కూడా దరఖాస్తు చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "47",
+      "question_en": "What is the process for vehicle scrapping?",
+      "question_te": "వాహన స్క్రాపింగ్ ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన స్క్రాపింగ్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "48",
+      "question_en": "How can I check toll charges online?",
+      "question_te": "టోల్ ఛార్జీలను ఆన్లైన్లో ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "టోల్ ఛార్జీలను ఆన్లైన్లో తనిఖీ చేయవచ్చు. వివరాలకు టోల్ ప్లాజా వెబ్సైట్ను సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "49",
+      "question_en": "What are the bus stand facilities?",
+      "question_te": "బస్సు స్టాండ్ సౌకర్యాలు ఏమిటి?",
+      "answer_te": "బస్సు స్టాండ్లలో టాయిలెట్ సౌకర్యాలు, కాఫీ షాప్, టికెట్ కౌంటర్ మరియు వేచి ఉండే స్థలాలు అందుబాటులో ఉన్నాయి. నమస్తే."
+    },
+    {
+      "id": "50",
+      "question_en": "How can I get a vehicle NOC?",
+      "question_te": "వాహన NOC ఎలా పొందగలను?",
+      "answer_te": "వాహన NOC కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "51",
+      "question_en": "What is the fine for not having vehicle insurance?",
+      "question_te": "వాహన ఇన్సూరెన్స్ లేకపోవడానికి జరిమానా ఎంత?",
+      "answer_te": "వాహన ఇన్సూరెన్స్ లేకపోవడానికి రూ. 2,000 జరిమానా విధించబడుతుంది. ఎల్లప్పుడూ ఇన్సూరెన్స్ ఉంచండి. నమస్తే."
+    },
+    {
+      "id": "52",
+      "question_en": "Are there bus services to tourist places?",
+      "question_te": "పర్యాటక ప్రదేశాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "అవును, ప్రధాన పర్యాటక ప్రదేశాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "53",
+      "question_en": "How can I file a complaint about road conditions?",
+      "question_te": "రోడ్ పరిస్థితుల గురించి ఫిర్యాదు ఎలా దాఖలు చేయగలను?",
+      "answer_te": "రోడ్ పరిస్థితుల గురించి మొబైల్ యాప్ లేదా కాల్ సెంటర్ ద్వారా ఫిర్యాదు దాఖలు చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "54",
+      "question_en": "What is the vehicle registration fee?",
+      "question_te": "వాహన నమోదు రుసుము ఎంత?",
+      "answer_te": "వాహన నమోదు రుసుము వాహన రకం మరియు ఇంజిన్ సామర్థ్యం ఆధారంగా మారుతూ ఉంటుంది. వివరాలకు RTOని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "55",
+      "question_en": "How can I get a commercial driving license?",
+      "question_te": "వాణిజ్య డ్రైవింగ్ లైసెన్స్ ఎలా పొందగలను?",
+      "answer_te": "వాణిజ్య డ్రైవింగ్ లైసెన్స్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, ప్రత్యేక టెస్ట్ ఇచ్చి, డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "56",
+      "question_en": "What are the bus ticket cancellation policies?",
+      "question_te": "బస్సు టికెట్ రద్దు విధానాలు ఏమిటి?",
+      "answer_te": "బస్సు టికెట్ రద్దు విధానాలు TSRTC వెబ్సైట్లో వివరించబడ్డాయి. కొన్ని షరతులతో రద్దు చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "57",
+      "question_en": "How can I check vehicle owner details?",
+      "question_te": "వాహన యజమాని వివరాలను ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన యజమాని వివరాలను RTO కార్యాలయంలో లేదా ఆన్లైన్లో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "58",
+      "question_en": "What is the fine for drunk driving?",
+      "question_te": "మత్తులో డ్రైవింగ్ చేయడానికి జరిమానా ఎంత?",
+      "answer_te": "మత్తులో డ్రైవింగ్ చేయడం తీవ్రమైన నేరం. రూ. 10,000 జరిమానా మరియు జైలు శిక్ష కూడా విధించబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "59",
+      "question_en": "Are there bus services connecting airports?",
+      "question_te": "విమానాశ్రయాలను కనెక్ట్ చేసే బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "అవును, విమానాశ్రయాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "60",
+      "question_en": "How can I get a vehicle permit for inter-state travel?",
+      "question_te": "రాష్ట్రాంతర ప్రయాణానికి వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "రాష్ట్రాంతర ప్రయాణానికి RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "61",
+      "question_en": "What are the bus services to railway stations?",
+      "question_te": "రైల్వే స్టేషన్లకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన రైల్వే స్టేషన్లకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "62",
+      "question_en": "How can I check vehicle challan status?",
+      "question_te": "వాహన చలాన్ స్థితిని ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన చలాన్ స్థితిని ఆన్లైన్లో లేదా మొబైల్ యాప్ ద్వారా తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "63",
+      "question_en": "What is the process for vehicle modification?",
+      "question_te": "వాహన మార్పు ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన మార్పు కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అనుమతి పొందాలి. కొన్ని మార్పులు నిషేధించబడ్డాయి. నమస్తే."
+    },
+    {
+      "id": "64",
+      "question_en": "Are there bus services for medical emergencies?",
+      "question_te": "వైద్య అత్యవసరాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "వైద్య అత్యవసరాలకు 108 అత్యవసర సేవను కాల్ చేయండి. ప్రత్యేక వాహనాలు అందుబాటులో ఉన్నాయి. నమస్తే."
+    },
+    {
+      "id": "65",
+      "question_en": "How can I get a vehicle RC book duplicate?",
+      "question_te": "వాహన RC బుక్ డూప్లికేట్ ఎలా పొందగలను?",
+      "answer_te": "వాహన RC బుక్ డూప్లికేట్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "66",
+      "question_en": "What are the bus services to IT hubs?",
+      "question_te": "IT హబ్‌లకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన IT హబ్‌లకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "67",
+      "question_en": "How can I report a traffic signal malfunction?",
+      "question_te": "ట్రాఫిక్ సిగ్నల్ లోపాన్ని ఎలా నివేదించగలను?",
+      "answer_te": "ట్రాఫిక్ సిగ్నల్ లోపాన్ని పోలీసులకు లేదా మొబైల్ యాప్ ద్వారా నివేదించవచ్చు. త్వరగా పరిష్కరించబడుతుంది. నమస్తే."
+    },
+    {
+      "id": "68",
+      "question_en": "What is the vehicle registration renewal process?",
+      "question_te": "వాహన నమోదు నవీకరణ ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన నమోదు నవీకరణ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "69",
+      "question_en": "Are there bus services connecting educational institutions?",
+      "question_te": "విద్యా సంస్థలను కనెక్ట్ చేసే బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన విద్యా సంస్థలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "70",
+      "question_en": "How can I get a vehicle permit for goods transport?",
+      "question_te": "సరుకు రవాణా కోసం వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "సరుకు రవాణా కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "71",
+      "question_en": "What are the bus services to industrial areas?",
+      "question_te": "పారిశ్రామిక ప్రాంతాలకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన పారిశ్రామిక ప్రాంతాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "72",
+      "question_en": "How can I check vehicle emission standards?",
+      "question_te": "వాహన ఉద్గార ప్రమాణాలను ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన ఉద్గార ప్రమాణాలను RTO కార్యాలయంలో లేదా ఆన్లైన్లో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "73",
+      "question_en": "What is the fine for not having PUC certificate?",
+      "question_te": "PUC సర్టిఫికేట్ లేకపోవడానికి జరిమానా ఎంత?",
+      "answer_te": "PUC సర్టిఫికేట్ లేకపోవడానికి రూ. 1,000 జరిమానా విధించబడుతుంది. ప్రతి 6 నెలలకు PUC తనిఖీ చేయించండి. నమస్తే."
+    },
+    {
+      "id": "74",
+      "question_en": "Are there bus services to hospitals?",
+      "question_te": "ఆసుపత్రులకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన ఆసుపత్రులకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "75",
+      "question_en": "How can I get a vehicle permit for passenger transport?",
+      "question_te": "ప్రయాణికుల రవాణా కోసం వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "ప్రయాణికుల రవాణా కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "76",
+      "question_en": "What are the bus services to shopping malls?",
+      "question_te": "షాపింగ్ మాల్‌లకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన షాపింగ్ మాల్‌లకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "77",
+      "question_en": "How can I check vehicle tax payment status?",
+      "question_te": "వాహన పన్ను చెల్లింపు స్థితిని ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన పన్ను చెల్లింపు స్థితిని ఆన్లైన్లో లేదా RTO కార్యాలయంలో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "78",
+      "question_en": "What is the process for vehicle hypothecation?",
+      "question_te": "వాహన హైపోథికేషన్ ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన హైపోథికేషన్ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "79",
+      "question_en": "Are there bus services to religious places?",
+      "question_te": "మతపరమైన ప్రదేశాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన మతపరమైన ప్రదేశాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "80",
+      "question_en": "How can I get a vehicle permit for construction vehicles?",
+      "question_te": "నిర్మాణ వాహనాలకు వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "నిర్మాణ వాహనాలకు RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "81",
+      "question_en": "What are the bus services to government offices?",
+      "question_te": "ప్రభుత్వ కార్యాలయాలకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన ప్రభుత్వ కార్యాలయాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "82",
+      "question_en": "How can I check vehicle permit validity?",
+      "question_te": "వాహన పర్మిట్ చెల్లుబాటును ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన పర్మిట్ చెల్లుబాటును ఆన్లైన్లో లేదా RTO కార్యాలయంలో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "83",
+      "question_en": "What is the process for vehicle re-registration?",
+      "question_te": "వాహన పునర్నమోదు ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన పునర్నమోదు కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "84",
+      "question_en": "Are there bus services to sports complexes?",
+      "question_te": "క్రీడా సంక్లిష్టాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన క్రీడా సంక్లిష్టాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "85",
+      "question_en": "How can I get a vehicle permit for agricultural vehicles?",
+      "question_te": "వ్యవసాయ వాహనాలకు వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "వ్యవసాయ వాహనాలకు RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "86",
+      "question_en": "What are the bus services to entertainment hubs?",
+      "question_te": "వినోద హబ్‌లకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన వినోద హబ్‌లకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "87",
+      "question_en": "How can I check vehicle permit renewal status?",
+      "question_te": "వాహన పర్మిట్ నవీకరణ స్థితిని ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన పర్మిట్ నవీకరణ స్థితిని ఆన్లైన్లో లేదా RTO కార్యాలయంలో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "88",
+      "question_en": "What is the process for vehicle color change?",
+      "question_te": "వాహన రంగు మార్పు ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన రంగు మార్పు కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అనుమతి పొందాలి. నమస్తే."
+    },
+    {
+      "id": "89",
+      "question_en": "Are there bus services to residential colonies?",
+      "question_te": "నివాస కాలనీలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన నివాస కాలనీలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "90",
+      "question_en": "How can I get a vehicle permit for emergency services?",
+      "question_te": "అత్యవసర సేవలకు వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "అత్యవసర సేవలకు RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "91",
+      "question_en": "What are the bus services to business districts?",
+      "question_te": "వ్యాపార జిల్లాలకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన వ్యాపార జిల్లాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "92",
+      "question_en": "How can I check vehicle permit cancellation status?",
+      "question_te": "వాహన పర్మిట్ రద్దు స్థితిని ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన పర్మిట్ రద్దు స్థితిని ఆన్లైన్లో లేదా RTO కార్యాలయంలో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "93",
+      "question_en": "What is the process for vehicle engine replacement?",
+      "question_te": "వాహన ఇంజిన్ భర్తీ ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన ఇంజిన్ భర్తీ కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అనుమతి పొందాలి. నమస్తే."
+    },
+    {
+      "id": "94",
+      "question_en": "Are there bus services to cultural centers?",
+      "question_te": "సాంస్కృతిక కేంద్రాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "ప్రధాన సాంస్కృతిక కేంద్రాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "95",
+      "question_en": "How can I get a vehicle permit for special events?",
+      "question_te": "ప్రత్యేక కార్యక్రమాలకు వాహన పర్మిట్ ఎలా పొందగలను?",
+      "answer_te": "ప్రత్యేక కార్యక్రమాలకు RTO కార్యాలయంలో దరఖాస్తు చేసి, అవసరమైన డాక్యుమెంట్లను సమర్పించాలి. నమస్తే."
+    },
+    {
+      "id": "96",
+      "question_en": "What are the bus services to transit hubs?",
+      "question_te": "ట్రాన్సిట్ హబ్‌లకు బస్సు సేవలు ఏమిటి?",
+      "answer_te": "ప్రధాన ట్రాన్సిట్ హబ్‌లకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "97",
+      "question_en": "How can I check vehicle permit transfer status?",
+      "question_te": "వాహన పర్మిట్ బదిలీ స్థితిని ఎలా తనిఖీ చేయగలను?",
+      "answer_te": "వాహన పర్మిట్ బదిలీ స్థితిని ఆన్లైన్లో లేదా RTO కార్యాలయంలో తనిఖీ చేయవచ్చు. నమస్తే."
+    },
+    {
+      "id": "98",
+      "question_en": "What is the process for vehicle body modification?",
+      "question_te": "వాహన బాడీ మార్పు ప్రక్రియ ఏమిటి?",
+      "answer_te": "వాహన బాడీ మార్పు కోసం RTO కార్యాలయంలో దరఖాస్తు చేసి, అనుమతి పొందాలి. కొన్ని మార్పులు నిషేధించబడ్డాయి. నమస్తే."
+    },
+    {
+      "id": "99",
+      "question_en": "Are there bus services to suburban areas?",
+      "question_te": "పరిసర ప్రాంతాలకు బస్సు సేవలు ఉన్నాయా?",
+      "answer_te": "పరిసర ప్రాంతాలకు బస్సు సేవలు అందుబాటులో ఉన్నాయి. వివరాలకు TSRTCని సంప్రదించండి. నమస్తే."
+    },
+    {
+      "id": "100",
+      "question_en": "How can I get information about new bus routes?",
+      "question_te": "కొత్త బస్సు రూట్ల గురించి సమాచారం ఎలా పొందగలను?",
+      "answer_te": "కొత్త బస్సు రూట్ల గురించి TSRTC వెబ్సైట్, మొబైల్ యాప్ లేదా కాల్ సెంటర్ ద్వారా సమాచారం పొందవచ్చు. నమస్తే."
+    }
+  ]
+}
+
+
